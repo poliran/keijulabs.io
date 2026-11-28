@@ -20,6 +20,21 @@ section{padding:92px 0}.section-head{max-width:700px;margin-bottom:42px}.section
 .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.phase small{color:#078b7e;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.phase h3{margin:12px 0}.policy strong{display:block;font:700 .92rem Manrope}.policy span{font-size:.77rem;color:var(--muted)}
 .contact{background:linear-gradient(120deg,#0a263a,#104355);color:white}.contact-row{display:flex;align-items:center;justify-content:space-between;gap:35px}.contact h2{margin:15px 0;max-width:670px}.contact p{color:#b3c8d1;max-width:650px}.contact .btn{white-space:nowrap}
 footer{background:#061522;color:#90a8b6;padding:28px 0;font-size:.79rem}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.foot strong{color:#e5f2f3;font:800 1rem Manrope}.foot-links{display:flex;gap:18px}.foot-links a:hover{color:var(--teal)}
+
+/* KeiJu Labs founder profiles */
+.founders-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.founder-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.founder-top{display:flex;align-items:center;gap:15px;margin-bottom:18px}
+.founder-avatar{width:58px;height:58px;flex:0 0 58px;border-radius:16px;background:linear-gradient(135deg,#39d4c0,#138e92);display:grid;place-items:center;color:#062334;font:800 1.2rem Manrope}
+.founder-role{color:#078b7e;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.founder-card h3{margin-top:4px;font-size:1.35rem}
+.founder-card p{font-size:.9rem}
+.founder-focus{display:flex;flex-wrap:wrap;gap:7px;margin-top:17px}
+.founder-focus span{background:var(--mint);color:#17665f;border-radius:99px;padding:5px 10px;font-size:.7rem;font-weight:700}
+.founder-vision{margin-top:18px;padding:22px;border-radius:16px;background:#eaf4f1}
+.founder-vision p{margin-top:7px}
+@media(max-width:650px){.founders-grid{grid-template-columns:1fr}}
+
 @media(max-width:900px){.hero-grid,.about,.ai-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.arch-grid,.policy-grid{grid-template-columns:1fr 1fr}.about{gap:30px}}
 @media(max-width:650px){.wrap{width:calc(100% - 32px)}section{padding:70px 0}.nav{height:66px}.menu{display:block}.links{display:none;position:absolute;top:66px;left:0;right:0;background:#071a2b;padding:20px 22px 24px;flex-direction:column;align-items:stretch}.links.open{display:flex}.hero{padding:72px 0 55px}.hero h1{font-size:2.8rem}.hero-grid{gap:38px}.cards,.tiles,.lgu-grid{grid-template-columns:1fr}.timeline{grid-template-columns:1fr 1fr}.strip .wrap{justify-content:flex-start}.strip small{width:100%}.contact-row{align-items:flex-start;flex-direction:column}.foot{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -29,7 +44,7 @@ footer{background:#061522;color:#90a8b6;padding:28px 0;font-size:.79rem}.foot{di
 <header><div class="wrap nav">
 <a class="brand" href="#home"><span class="mark">K</span><span>KeiJu Labs<small>GovTech · Philippines</small></span></a>
 <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-<nav class="links" aria-label="Main navigation"><a href="#about">About</a><a href="#solutions">Solutions</a><a href="#technology">Technology</a><a href="#lgus">LGU Engagement</a><a href="#roadmap">Roadmap</a><a class="pill" href="#contact">Let’s connect ↗</a></nav>
+<nav class="links" aria-label="Main navigation"><a href="#about">About</a><a href="#solutions">Solutions</a><a href="#technology">Technology</a><a href="#founders">Founders</a><a href="#lgus">LGU Engagement</a><a href="#roadmap">Roadmap</a><a class="pill" href="#contact">Let’s connect ↗</a></nav>
 </div></header>
 <main>
 <section class="hero" id="home"><div class="wrap hero-grid"><div>
@@ -71,6 +86,39 @@ footer{background:#061522;color:#90a8b6;padding:28px 0;font-size:.79rem}.foot{di
 <div class="timeline"><article class="phase"><small>Month 01</small><h3>Discover & design</h3><p>Requirements consultations, business registration, architecture baseline, and UX refinement.</p></article><article class="phase"><small>Month 02</small><h3>Build the core</h3><p>New application, renewal, departmental routing, and two isolated sample LGU tenant profiles.</p></article><article class="phase"><small>Month 03</small><h3>Integrate & verify</h3><p>AI/OCR prototype, completeness checks, accuracy benchmarks, and 30+ test scenarios.</p></article><article class="phase"><small>Month 04</small><h3>Evaluate & prepare</h3><p>Proposed LGU user testing, security and privacy QA, final prototype, and commercialization plan.</p></article></div></div></section>
 <section><div class="wrap"><div class="section-head"><span class="eyebrow">Policy alignment</span><h2>Grounded in the Philippine digital government context.</h2><p>The proposal identifies these laws as design and compliance considerations. Formal reviews are required before production deployment.</p></div>
 <div class="policy-grid"><div class="policy"><strong>RA 11032</strong><span>Ease of Doing Business and Efficient Government Service Delivery Act</span></div><div class="policy"><strong>RA 11337</strong><span>Innovative Startup Act</span></div><div class="policy"><strong>RA 10173</strong><span>Data Privacy Act of 2012</span></div><div class="policy"><strong>RA 8792</strong><span>Electronic Commerce Act</span></div></div></div></section>
+
+<section id="founders">
+<div class="wrap">
+  <div class="section-head">
+    <span class="eyebrow">The people behind KeiJu Labs</span>
+    <h2>Founders building practical GovTech.</h2>
+    <p>KeiJu Labs is driven by a shared goal: develop useful, scalable digital tools that respond to the needs of Philippine local governments and the communities they serve.</p>
+  </div>
+  <div class="founders-grid">
+    <article class="founder-card">
+      <div class="founder-top">
+        <div class="founder-avatar" aria-hidden="true">JE</div>
+        <div><div class="founder-role">Founder</div><h3>Jufil Ende</h3></div>
+      </div>
+      <p>Jufil Ende leads the vision and direction of KeiJu Labs, focusing on practical technology solutions for public-sector service delivery. The work centers on understanding local government processes and shaping digital tools that can help make business permitting and licensing more accessible, coordinated, and efficient.</p>
+      <div class="founder-focus"><span>GovTech vision</span><span>Public-service innovation</span><span>LGU-focused solutions</span></div>
+    </article>
+    <article class="founder-card">
+      <div class="founder-top">
+        <div class="founder-avatar" aria-hidden="true">KP</div>
+        <div><div class="founder-role">Co-Founder</div><h3>Keith Poliran</h3></div>
+      </div>
+      <p>Keith Poliran contributes to the technical direction and development of KeiJu Labs solutions. His focus is translating government and business requirements into maintainable, user-friendly software, including the architecture and implementation of AI-enabled, multi-tenant SaaS applications and system integrations.</p>
+      <div class="founder-focus"><span>Software architecture</span><span>Full-stack development</span><span>AI-enabled SaaS</span></div>
+    </article>
+  </div>
+  <div class="founder-vision">
+    <h3>One shared vision</h3>
+    <p>To build practical, scalable, and locally relevant digital solutions that help Philippine LGUs deliver better services to businesses and citizens.</p>
+  </div>
+</div>
+</section>
+
 <section class="contact" id="contact"><div class="wrap contact-row"><div><span class="eyebrow" style="color:#69e6d4">Let’s build better services</span><h2>Have an idea for more accessible local government services?</h2><p>KeiJu Labs welcomes conversations with LGU stakeholders, public-service teams, and technology partners interested in the future of digital business permitting.</p></div><a class="btn primary" href="https://github.com/poliran/keijulabs.io" target="_blank" rel="noopener">Connect on GitHub ↗</a></div></section>
 </main>
 <footer><div class="wrap foot"><div><strong>KeiJu Labs</strong><br>Practical GovTech for the Philippines.</div><div class="foot-links"><a href="#about">About</a><a href="#solutions">Solutions</a><a href="#roadmap">Roadmap</a><a href="https://github.com/poliran/keijulabs.io" target="_blank" rel="noopener">GitHub ↗</a></div><div>© <span id="year"></span> KeiJu Labs. All rights reserved.</div></div></footer>
