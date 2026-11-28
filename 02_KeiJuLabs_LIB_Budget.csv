@@ -1,0 +1,11 @@
+LIB Category,Expense Item,Proposed Amount (PHP),Share,Purpose / Audit Notes & Deliverables
+Personnel Services / Honoraria,Core Software Engineering (Backend/Frontend/Multi-Tenant),180000,36%,"Full-stack TypeScript, Node.js, React & MySQL development across 4 months (PHP 45,000/mo equivalent across technical team)"
+Personnel Services / Honoraria,AI/OCR Pipeline Engineering & QA Testing,75000,15%,"OCR extraction, document classification logic, 30+ test scenarios, and tenant-isolation QA"
+Personnel Services / Honoraria,UI/UX Design & Accessibility Engineering,30000,6%,"Responsive BPLO/applicant portal UI, walk-in mode UX, and accessibility refinement"
+MOOE - Cloud & Software,Cloud Hosting, Database & Security Controls,45000,9%,"Cloud compute, managed MySQL, encrypted storage, backups, domain (keijulabs.ph) & security tools"
+MOOE - Cloud & Software,AI/OCR API Credits & Test Datasets,35000,7%,"Cloud OCR/vision model API tokens and synthetic permit document processing benchmarks"
+MOOE - Pilot & Field Ops,LGU Pilot Implementation & UAT (Manolo Fortich & Libona),55000,11%,"Tenant configuration for 2 LGUs, on-site UAT sessions (10+ participants), printed manuals & field connectivity"
+MOOE - Pilot & Field Ops,Stakeholder Consultations & Local Travel (Bukidnon),25000,5%,"Transportation, field coordination, and requirements workshops with BPLO, Treasurer & MPDO staff"
+MOOE - Regulatory & Docs,Startup Registration (SEC/DTI) & Privacy/Technical Docs,35000,7%,"Mandatory Track A business registration fees for KeiJu Labs, RA 10173 privacy impact docs & system manuals"
+MOOE - Contingency / Admin,Communications, Supplies & Audit Documentation,20000,4%,"Grant reporting, notarization, official receipts/bookkeeping compliance, and project communications"
+TOTAL,,500000,100%,"Aligned with DICT SGF Track A (4 equal tranches of PHP 125,000); subject to final DICT LIB format"
